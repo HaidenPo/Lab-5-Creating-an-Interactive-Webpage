@@ -1,0 +1,65 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.circle_container {
+    display: flex;
+    gap: 10px;
+}
+
+.circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 2px solid #333;
+}
+
+div.logo {
+    display: flex;
+    align-items: center;
+}
+
+.container {
+   margin-top: 15px;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    width: 150px;
+    padding: 8px;
+    color: black;
+    border: 1px solid #333;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #333;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+div {
+    display: inline-block;
+}
+
+.section label {
+    width: 120px;
+    text-align: right;
+    margin-right: 10px;
+}
+
+
+.section div {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 8px;
+}
